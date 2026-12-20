@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Email verification confirmation page for TEXTIFY from VellaWorks desktop app.">
+  <title>Email Verified — TEXTIFY — VellaWorks</title>
+  <link rel="icon" type="image/png" href="assets/vellaworks-logo.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>#vw-transition{display:none!important;}</style></noscript>
+</head>
+<body>
+  <div id="vw-transition" class="entering" aria-hidden="true" style="position:fixed;inset:0;background:#070709;z-index:12000;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+    <canvas id="vw-trans-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
+    <div id="vw-trans-flash" style="position:absolute;inset:0;opacity:0;pointer-events:none;z-index:2;"></div>
+    <div class="vw-trans-wrap" style="position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks" class="vw-trans-logo" style="width:96px;height:96px;object-fit:contain;">
+      <span class="vw-trans-wordmark" style="font-family:Outfit,'Segoe UI',system-ui,sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:0.3em;color:#f5f5f7;text-transform:uppercase;">VELLA<b style="color:#ff5412;">WORKS</b></span>
+    </div>
+  </div>
+  <script src="assets/thunder-transition.js"></script>
+  <header class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks Logo">
+      <span>VELLA<b>WORKS</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html" class="">Home</a><a href="vayan.html" class="">VAYAN</a><a href="textify.html" class="">TEXTIFY</a><a href="about.html" class="">About Us</a><a href="privacy.html" class="">Privacy</a><a href="terms.html" class="">Terms</a><a href="license.html" class="">License</a><a href="contact.html" class="">Contact</a>
+    </nav>
+  </div>
+</header>
+  <main class="container narrow">
+    
+<div class="page-header" style="padding-top:38px;">
+  <span class="badge ok" id="av-badge">TEXTIFY Account Verification</span>
+  <h1 id="av-title"><span class="shimmer">Checking Verification Status...</span></h1>
+  <p id="av-sub">Please wait a moment while we confirm your email link.</p>
+</div>
+
+<section class="card" style="text-align:center;max-width:680px;margin:0 auto;">
+  <div id="av-icon" style="font-size:48px;margin-bottom:12px;">&#9989;</div>
+  <h2 id="av-heading">Email Verification</h2>
+  <p id="av-body" style="color:var(--text-secondary);margin:10px 0 22px;">
+    Once your email is confirmed, return to the <strong>TEXTIFY from VellaWorks</strong> desktop app on Windows and click <strong>Sign In</strong> with your email and password.
+  </p>
+  <div class="btn-row" style="justify-content:center;">
+    <a href="textify.html" class="btn btn-volt">Back to TEXTIFY Page</a>
+    <a href="index.html" class="btn btn-outline">VellaWorks Home</a>
+  </div>
+</section>
+
+<script>
+(function () {
+  var hashParams = new URLSearchParams((window.location.hash || "").replace(/^#/, ""));
+  var queryParams = new URLSearchParams(window.location.search || "");
+  var err = hashParams.get("error") || queryParams.get("error");
+  var errDesc = hashParams.get("error_description") || queryParams.get("error_description");
+  var hasSuccess =
+    hashParams.has("access_token") ||
+    queryParams.has("code") ||
+    queryParams.has("token_hash") ||
+    (hashParams.get("type") || queryParams.get("type")) === "signup" ||
+    (hashParams.get("type") || queryParams.get("type")) === "email";
+
+  // Remove any auth tokens/fragments from address bar & history immediately
+  if (window.location.hash || window.location.search) {
+    try {
+      window.history.replaceState(null, document.title, window.location.pathname);
+    } catch (e) {}
+  }
+
+  var badge = document.getElementById("av-badge");
+  var title = document.getElementById("av-title");
+  var sub = document.getElementById("av-sub");
+  var icon = document.getElementById("av-icon");
+  var heading = document.getElementById("av-heading");
+  var body = document.getElementById("av-body");
+
+  if (err) {
+    badge.textContent = "Verification Link Issue";
+    badge.className = "badge warn";
+    title.textContent = "Link Expired or Invalid";
+    sub.textContent = "Aapka verification link expire ya already use ho chuka hai.";
+    icon.textContent = "\u26A0\uFE0F";
+    heading.textContent = "Could Not Confirm Link";
+    body.textContent = (errDesc ? errDesc + " " : "") + "Open TEXTIFY on Windows, go to Sign In -> Resend Verification Email (ya Email Code / GitHub Sign-In use karein).";
+  } else if (hasSuccess) {
+    badge.textContent = "Verified Successfully";
+    badge.className = "badge ok";
+    title.textContent = "Email Verified!";
+    sub.textContent = "Aapka TEXTIFY account confirm ho chuka hai.";
+    icon.textContent = "\u2705";
+    heading.textContent = "Ab App Par Wapas Jaayein";
+    body.textContent = "You can safely close this browser tab, return to TEXTIFY from VellaWorks on Windows, and click Sign In with your email and password.";
+  } else {
+    badge.textContent = "TEXTIFY Verification";
+    badge.className = "badge";
+    title.textContent = "TEXTIFY Email Verification";
+    sub.textContent = "Yeh page sirf Gmail verification link click karne ke baad confirmation dikhata hai.";
+    icon.textContent = "\u2709\uFE0F";
+    heading.textContent = "Open Your Verification Email";
+    body.textContent = "Check your inbox (and Spam folder) for the link from Supabase / TEXTIFY. Click it, then return to the TEXTIFY desktop app and click Sign In.";
+  }
+})();
+</script>
+
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>VellaWorks Studio</strong> &bull; Windows Desktop Software &bull; Email: <a href="mailto:anmol7311tiwari@gmail.com">anmol7311tiwari@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="vayan.html">VAYAN</a>
+      <a href="textify.html">TEXTIFY</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="license.html">License</a>
+      <a href="third-party-notices.html">Third-Party Notices</a>
+    </div>
+  </div>
+</footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

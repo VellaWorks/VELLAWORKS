@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="100%" height="100%" class="vayan-emblem-svg">
+  <defs>
+    <!-- Silver-white gradient matching Vayan luxury palette -->
+    <linearGradient id="vayanSilverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#F2F1F8"/>
+      <stop offset="85%" stop-color="#C2C0D0"/>
+      <stop offset="100%" stop-color="#9C99AA"/>
+    </linearGradient>
+
+    <!-- Deep obsidian radial background for the circle -->
+    <radialGradient id="vayanDiscGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0E0D14"/>
+      <stop offset="70%" stop-color="#08070C"/>
+      <stop offset="100%" stop-color="#030205"/>
+    </radialGradient>
+
+    <!-- Intense core neon bloom filter -->
+    <filter id="vayanCoreGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur1"/>
+      <feGaussianBlur stdDeviation="18" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="vayanBladeGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- PURE CIRCULAR EMBLEM BOUNDARY (NO SQUARES) -->
+  <!-- Base Circular Disc Fill -->
+  <circle cx="512" cy="512" r="505" fill="url(#vayanDiscGrad)" class="vayan-disc-base" />
+
+  <!-- Outer Main Circular Boundary Ring -->
+  <circle cx="512" cy="512" r="502" fill="none" stroke="rgba(255, 255, 255, 0.45)" stroke-width="3" class="vayan-circle-boundary" filter="url(#vayanBladeGlow)" />
+
+  <!-- Inner Concentric Hairline Ring -->
+  <circle cx="512" cy="512" r="492" fill="none" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1.5" class="vayan-circle-inner-ring" />
+
+  <!-- APEX FLOATING DOT -->
+  <circle cx="510" cy="303" r="14" fill="url(#vayanSilverGrad)" class="vayan-part vayan-apex-dot" filter="url(#vayanCoreGlow)" />
+
+  <!-- MAIN V STRUCTURE (LEFT WING + INNER BLADE) -->
+  <path d="M 764,161 L 674,327 L 516,641 L 352,303 L 239,235 L 481,740 Z" fill="url(#vayanSilverGrad)" class="vayan-part vayan-main-v" filter="url(#vayanCoreGlow)" />
+
+  <!-- MIDDLE SPEED BLADE -->
+  <path d="M 668,271 L 626,303 L 510,577 Z" fill="url(#vayanSilverGrad)" class="vayan-part vayan-blade-mid" filter="url(#vayanBladeGlow)" />
+
+  <!-- OUTER NEEDLE BLADE -->
+  <path d="M 781,236 L 736,292 L 499,774 L 502,785 L 512,804 L 579,666 Z" fill="url(#vayanSilverGrad)" class="vayan-part vayan-blade-outer" filter="url(#vayanBladeGlow)" />
+</svg>

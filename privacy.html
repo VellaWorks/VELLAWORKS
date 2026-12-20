@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accurate Privacy Policy for VellaWorks website, VAYAN, and TEXTIFY (India DPDP Act 2023, GDPR, CCPA).">
+  <title>Privacy Policy — VellaWorks</title>
+  <link rel="icon" type="image/png" href="assets/vellaworks-logo.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>#vw-transition{display:none!important;}</style></noscript>
+</head>
+<body>
+  <div id="vw-transition" class="entering" aria-hidden="true" style="position:fixed;inset:0;background:#070709;z-index:12000;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+    <canvas id="vw-trans-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
+    <div id="vw-trans-flash" style="position:absolute;inset:0;opacity:0;pointer-events:none;z-index:2;"></div>
+    <div class="vw-trans-wrap" style="position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks" class="vw-trans-logo" style="width:96px;height:96px;object-fit:contain;">
+      <span class="vw-trans-wordmark" style="font-family:Outfit,'Segoe UI',system-ui,sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:0.3em;color:#f5f5f7;text-transform:uppercase;">VELLA<b style="color:#ff5412;">WORKS</b></span>
+    </div>
+  </div>
+  <script src="assets/thunder-transition.js"></script>
+  <header class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks Logo">
+      <span>VELLA<b>WORKS</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html" class="">Home</a><a href="vayan.html" class="">VAYAN</a><a href="textify.html" class="">TEXTIFY</a><a href="about.html" class="">About Us</a><a href="privacy.html" class="active">Privacy</a><a href="terms.html" class="">Terms</a><a href="license.html" class="">License</a><a href="contact.html" class="">Contact</a>
+    </nav>
+  </div>
+</header>
+  <main class="container narrow">
+    
+<div class="page-header">
+  <span class="badge">Effective December 19, 2026</span>
+  <h1><span class="shimmer">Privacy Policy</span></h1>
+  <p>Applies to VellaWorks Website, <strong>VAYAN</strong>, and <strong>TEXTIFY</strong>. Plain-language, code-verified disclosures — no hidden trackers.</p>
+</div>
+
+<div class="stack">
+  <section class="card" id="website">
+    <h2>1. VellaWorks Website</h2>
+    <p>The main homepage (<code>index.html</code>) loads Google Fonts and Three.js (from Cloudflare <code>cdnjs</code>) purely for typography and 3D visuals, which sends standard HTTP metadata (such as your IP address) to those CDNs. All download and legal pages load zero external scripts, fonts, cookies, or ad trackers. No VellaWorks analytics or ad pixels are used anywhere on this site. If you email us or message us on WhatsApp/Instagram, your message is handled solely to reply to your inquiry.</p>
+  </section>
+
+  <section class="card" id="vayan">
+    <h2>2. VAYAN (Desktop AI Assistant)</h2>
+    <p><strong>No VellaWorks central servers:</strong> Conversation history (<code>Memory_Logs/</code>), TTS cache, optional face files, and your <code>.env</code> API keys stay locally on your Windows PC. External calls go directly from your PC to providers you configure or invoke:</p>
+    <ul>
+      <li><strong>AI APIs (BYOK):</strong> Groq, Google Gemini, OpenAI, Anthropic, xAI, DeepSeek. Keys are stored in plaintext local <code>.env</code> — protect your Windows account.</li>
+      <li><strong>Voice &amp; Wake Listener:</strong> Setup requires explicit opt-in before installing any Startup listener. Cloud voice wake-word (<code>ENABLE_CLOUD_WAKE_WORD</code>) defaults to <strong>OFF</strong> (offline double-clap detection only, zero audio uploaded). Active voice commands use Google Web Speech API (<code>SpeechRecognition</code>); neural TTS (<code>edge-tts</code>) sends spoken text to Microsoft Edge speech servers (Windows SAPI5 runs offline).</li>
+      <li><strong>Camera, Biometrics &amp; Snapshots:</strong> Optional face enrollment (<code>SETUP_FACE.bat</code>) saves local files (<code>Memory_Logs/boss_face_profile.json</code> &amp; <code>boss_face_model.xml</code>) only on your PC — delete them anytime to withdraw consent (DPDP Act / GDPR Art. 9 / Illinois BIPA). Security/Snooper snapshot saving (<code>ALLOW_SNAPSHOT_SAVE</code>) defaults to <strong>OFF</strong>.</li>
+      <li><strong>Other Optional Endpoints:</strong> MediaPipe model downloads (<code>storage.googleapis.com</code>), HTTPS public IP lookup (<code>api.ipify.org</code>, <code>ipwho.is</code>, <code>ipapi.co</code>), DuckDuckGo search, Telegram Bot API (fail-closed; requires <code>TELEGRAM_ALLOWED_USER_ID</code>), Twilio Voice API (off by default), wireless Android ADB (private LAN), and user-requested <code>yt-dlp</code> URLs.</li>
+    </ul>
+    <p style="margin-top:10px;"><a href="legal/VAYAN-PRIVACY.md" style="color:var(--volt);text-decoration:underline;">Download full VAYAN-PRIVACY.md &rarr;</a></p>
+  </section>
+
+  <section class="card" id="textify">
+    <h2>3. TEXTIFY from VellaWorks (Video Studio)</h2>
+    <p>Core video editing, Whisper transcription, color grading, MediaPipe/OpenCV auto-zoom (coordinates in RAM only — <strong>no biometric identity database</strong>), and MP4 rendering run locally on your PC. The embedded server binds strictly to <code>127.0.0.1</code>.</p>
+    <ul>
+      <li><strong>Mandatory Email Verification or GitHub Sign-In (Supabase Auth):</strong> Access to TEXTIFY requires a verified email address (confirmation link or code) or GitHub OAuth account. Profile info and community items you upload are stored in Supabase (<code>kkuxxsaexrfqcbgncirl.supabase.co</code>, or your self-hosted project via <code>auth_config.json</code>). Session tokens are stored locally in <code>auth_session.json</code> until you sign out.</li>
+      <li><strong>No Sale / No Ad Use:</strong> Account data is used solely for authentication and attributing your voluntary community uploads — never sold or used for ads.</li>
+      <li><strong>Local API Keys:</strong> Optional BYOK AI keys (NVIDIA NIM, Gemini, Groq, OpenRouter, custom OpenAI-compatible) are stored in local plaintext SQLite (<code>texify.db</code>).</li>
+      <li><strong>Optional External Services:</strong> HuggingFace Whisper model downloads, sample demo voiceover via <code>edge-tts</code> (Microsoft Edge endpoint), Openverse, Wikipedia/Wikimedia, Iconify, Pexels/Pixabay/Freesound (with your own API keys), GitHub raw CC0 SFX, Cloudflare R2, Google Drive public links, and optional <code>yt-dlp</code>.</li>
+      <li><strong>No Real Payments:</strong> Any Plans/UPI/Razorpay modal in the free edition is a local UI simulation only — no bank/card/UPI details are collected.</li>
+    </ul>
+    <p style="margin-top:10px;"><a href="legal/TEXTIFY-PRIVACY.md" style="color:var(--volt);text-decoration:underline;">Download full TEXTIFY-PRIVACY.md &rarr;</a></p>
+  </section>
+
+  <section class="card">
+    <h2>4. Global Rights (India DPDP Act 2023, GDPR, CCPA &amp; Children)</h2>
+    <ul>
+      <li><strong>No Sale / No Ad Sharing:</strong> VellaWorks does not sell or share personal information for behavioral advertising.</li>
+      <li><strong>Your Rights:</strong> Access, correction, erasure, consent withdrawal, portability, and grievance redressal.</li>
+      <li><strong>Data Deletion:</strong> Uninstall and delete the local app folder (<code>%LOCALAPPDATA%\VellaWorks\TEXTIFY\</code> or your VAYAN folder + Desktop snapshots). To delete your TEXTIFY account or community uploads, email <a href="mailto:anmol7311tiwari@gmail.com" style="color:#fff;text-decoration:underline;">anmol7311tiwari@gmail.com</a>.</li>
+      <li><strong>Children&rsquo;s Privacy:</strong> Not intended for children under 13 (or under 18 in India without verifiable parental/guardian consent).</li>
+    </ul>
+  </section>
+</div>
+
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>VellaWorks Studio</strong> &bull; Windows Desktop Software &bull; Email: <a href="mailto:anmol7311tiwari@gmail.com">anmol7311tiwari@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="vayan.html">VAYAN</a>
+      <a href="textify.html">TEXTIFY</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="license.html">License</a>
+      <a href="third-party-notices.html">Third-Party Notices</a>
+    </div>
+  </div>
+</footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

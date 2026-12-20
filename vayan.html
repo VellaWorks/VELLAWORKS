@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Download VAYAN for Windows 10/11 after reviewing minimum requirements, Privacy Policy, Terms, and License.">
+  <title>Download VAYAN for Windows — VellaWorks</title>
+  <link rel="icon" type="image/png" href="assets/vellaworks-logo.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>#vw-transition{display:none!important;}</style></noscript>
+</head>
+<body>
+  <div id="vw-transition" class="entering" aria-hidden="true" style="position:fixed;inset:0;background:#070709;z-index:12000;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+    <canvas id="vw-trans-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
+    <div id="vw-trans-flash" style="position:absolute;inset:0;opacity:0;pointer-events:none;z-index:2;"></div>
+    <div class="vw-trans-wrap" style="position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks" class="vw-trans-logo" style="width:96px;height:96px;object-fit:contain;">
+      <span class="vw-trans-wordmark" style="font-family:Outfit,'Segoe UI',system-ui,sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:0.3em;color:#f5f5f7;text-transform:uppercase;">VELLA<b style="color:#ff5412;">WORKS</b></span>
+    </div>
+  </div>
+  <script src="assets/thunder-transition.js"></script>
+  <header class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks Logo">
+      <span>VELLA<b>WORKS</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html" class="">Home</a><a href="vayan.html" class="active">VAYAN</a><a href="textify.html" class="">TEXTIFY</a><a href="about.html" class="">About Us</a><a href="privacy.html" class="">Privacy</a><a href="terms.html" class="">Terms</a><a href="license.html" class="">License</a><a href="contact.html" class="">Contact</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<div class="page-header">
+  <span class="badge orange">VAYAN v2.0.0 &bull; Download for Windows 10 / 11 (64-bit)</span>
+  <h1><span class="shimmer">VAYAN</span> for Windows</h1>
+  <p>Local-first AI workstation assistant with bundled Python 3.12 runtime, bring-your-own-key multi-LLM routing, privacy-first opt-in defaults, and zero studio tracking servers.</p>
+</div>
+
+<section class="card" style="margin-bottom:22px;">
+  <h2>Minimum Requirements &amp; Dependencies</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Requirement / Component</th><th>Minimum Needed</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Operating System</strong></td><td>Windows 10 (64-bit) or Windows 11 (64-bit)</td><td>Required</td></tr>
+        <tr><td><strong>Processor (CPU)</strong></td><td><strong>Intel Core i5</strong> (8th Gen+ recommended) / AMD Ryzen 5 equivalent</td><td>Recommended</td></tr>
+        <tr><td><strong>RAM</strong></td><td>4 GB minimum (8 GB recommended)</td><td>Required</td></tr>
+        <tr><td><strong>Free Disk Space</strong></td><td>813.3 MB installed (~1.4 GB free recommended with logs/cache)</td><td>Required</td></tr>
+        <tr><td><strong>Microsoft Edge WebView2 Runtime</strong></td><td>Evergreen Runtime (built into most Win 10/11 PCs)</td><td>Needed for Desktop UI</td></tr>
+        <tr><td><strong>Python 3.12 + Core Libraries</strong></td><td>OpenCV, MediaPipe, PyWebView, FFmpeg 7.1, Pygame, Requests, etc.</td><td><strong>Already Bundled</strong></td></tr>
+        <tr><td><strong>AI API Key (BYOK)</strong></td><td>Your own free/paid key (Groq, Gemini, OpenAI, Claude, xAI, or DeepSeek)</td><td>User-Provided (in Setup Wizard)</td></tr>
+        <tr><td><strong>Microphone / Webcam</strong></td><td>Any mic (voice/clap) or 720p webcam (gestures/vision)</td><td>Optional</td></tr>
+        <tr><td><strong>Internet Connection</strong></td><td>Needed for cloud AI APIs, voice STT/neural TTS &amp; optional Telegram/Twilio</td><td>Optional (offline commands work)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="consent-gate" data-consent-gate>
+  <h2>Required Agreements Before Download</h2>
+  <p class="gate-sub">Please read and tick all three columns below to unlock <strong>Download for Windows</strong> (<code>VAYAN_Setup.exe</code>).</p>
+  <div class="consent-grid">
+    <div class="consent-col">
+      <label><input type="checkbox" id="v-privacy"> <span>I agree to the Privacy Policy</span></label>
+      <small>I understand how local files, optional camera/mic/biometrics, and user-configured third-party APIs work. <a href="privacy.html#vayan" target="_blank" rel="noopener">Read Privacy Policy</a></small>
+    </div>
+    <div class="consent-col">
+      <label><input type="checkbox" id="v-terms"> <span>I agree to the Terms &amp; Disclaimer</span></label>
+      <small>Provided &ldquo;AS IS&rdquo; without warranty. I will review AI actions and only use automation/network tools lawfully on authorized systems. <a href="terms.html#vayan" target="_blank" rel="noopener">Terms</a> &bull; <a href="disclaimer.html" target="_blank" rel="noopener">Disclaimer</a></small>
+    </div>
+    <div class="consent-col">
+      <label><input type="checkbox" id="v-license"> <span>I agree to the License &amp; Notices</span></label>
+      <small>I have reviewed the software license and third-party notices (including FFmpeg 7.1 terms &amp; source offer). <a href="license.html#vayan" target="_blank" rel="noopener">License</a> &bull; <a href="third-party-notices.html#vayan" target="_blank" rel="noopener">Notices</a></small>
+    </div>
+  </div>
+  <div class="gate-action">
+    <div class="gate-status" data-gate-status>Tick all 3 boxes (0/3) to unlock download.</div>
+    <a href="https://github.com/VellaWorks/VELLAWORKS/releases/latest/download/VAYAN_Setup.exe" rel="noopener noreferrer" class="btn btn-primary disabled" aria-disabled="true" data-download-btn>
+      Download for Windows (VAYAN_Setup.exe)
+    </a>
+  </div>
+  <div class="notice warn" style="margin:16px 0 0;font-size:12.8px;">
+    <strong>Windows SmartScreen Note:</strong> Bina paid Code Signing Certificate ke Windows blue popup (<em>&ldquo;Windows protected your PC&rdquo;</em>) dikh sakta hai. <strong>Windows warning aane par &ldquo;More info&rdquo; par click karein, fir &ldquo;Run anyway&rdquo; dabaein.</strong>
+    Verify file safety on <a href="https://www.virustotal.com/gui/file/68fc23a05b6f1067517c700f5ea439360b8b073735c274dd9b5e36bc0f1a9092" target="_blank" rel="noopener noreferrer" style="color:var(--volt);text-decoration:underline;font-weight:700;">VirusTotal Scan Report (SHA-256) &rarr;</a>
+  </div>
+</section>
+
+<section class="card" style="margin-top:22px;">
+  <h2>Installer Verification &amp; Details</h2>
+  <div class="meta-row">
+    <span class="pill">File: VAYAN_Setup.exe</span>
+    <span class="pill">Download: 322.2 MB (337,803,953 bytes)</span>
+    <span class="pill">Installed: ~813.3 MB</span>
+    <span class="pill ok">Local Defender: No Threats</span>
+    <span class="pill warn">Unsigned Build</span>
+  </div>
+  <p style="font-size:13px;"><strong>SHA-256 Checksum:</strong></p>
+  <div class="hash-box">68FC23A05B6F1067517C700F5EA439360B8B073735C274DD9B5E36BC0F1A9092</div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>VellaWorks Studio</strong> &bull; Windows Desktop Software &bull; Email: <a href="mailto:anmol7311tiwari@gmail.com">anmol7311tiwari@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="vayan.html">VAYAN</a>
+      <a href="textify.html">TEXTIFY</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="license.html">License</a>
+      <a href="third-party-notices.html">Third-Party Notices</a>
+    </div>
+  </div>
+</footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

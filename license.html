@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Open-source licenses for VAYAN (GPL-3.0-or-later) and TEXTIFY (Apache-2.0) plus FFmpeg GPL-3.0 source offer.">
+  <title>Software Licenses — VellaWorks</title>
+  <link rel="icon" type="image/png" href="assets/vellaworks-logo.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>#vw-transition{display:none!important;}</style></noscript>
+</head>
+<body>
+  <div id="vw-transition" class="entering" aria-hidden="true" style="position:fixed;inset:0;background:#070709;z-index:12000;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+    <canvas id="vw-trans-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
+    <div id="vw-trans-flash" style="position:absolute;inset:0;opacity:0;pointer-events:none;z-index:2;"></div>
+    <div class="vw-trans-wrap" style="position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks" class="vw-trans-logo" style="width:96px;height:96px;object-fit:contain;">
+      <span class="vw-trans-wordmark" style="font-family:Outfit,'Segoe UI',system-ui,sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:0.3em;color:#f5f5f7;text-transform:uppercase;">VELLA<b style="color:#ff5412;">WORKS</b></span>
+    </div>
+  </div>
+  <script src="assets/thunder-transition.js"></script>
+  <header class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks Logo">
+      <span>VELLA<b>WORKS</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html" class="">Home</a><a href="vayan.html" class="">VAYAN</a><a href="textify.html" class="">TEXTIFY</a><a href="about.html" class="">About Us</a><a href="privacy.html" class="">Privacy</a><a href="terms.html" class="">Terms</a><a href="license.html" class="active">License</a><a href="contact.html" class="">Contact</a>
+    </nav>
+  </div>
+</header>
+  <main class="container narrow">
+    
+<div class="page-header">
+  <span class="badge ok">Open-Source Licenses</span>
+  <h1><span class="shimmer">Software Licenses</span></h1>
+  <p>Each VellaWorks project uses a license compatible with all bundled dependencies.</p>
+</div>
+
+<div class="stack">
+  <section class="card" id="vayan">
+    <h2>VAYAN — GNU GPL v3.0 or later (<code>GPL-3.0-or-later</code>)</h2>
+    <p>VAYAN is licensed under <code>GPL-3.0-or-later</code> so it stays 100% compatible with <code>mouseinfo</code>/<code>pymsgbox</code> (GPL-3.0+), <code>edge-tts</code> (LGPL-3.0), <code>pygame</code> (LGPL-2.1), <code>pyttsx3</code>/<code>certifi</code>/<code>tqdm</code> (MPL-2.0), and FFmpeg 7.1 (GPL-3.0). Incompatible GPLv2-only <code>pyTelegramBotAPI</code> and unused <code>undetected-chromedriver</code> were removed.</p>
+    <p style="margin-top:12px;"><a href="legal/VAYAN-LICENSE-GPLv3.txt" class="btn btn-outline">Read Full GPL-3.0 Text</a></p>
+  </section>
+
+  <section class="card" id="textify">
+    <h2>TEXTIFY — Apache License 2.0 (<code>Apache-2.0</code>)</h2>
+    <p>TEXTIFY&rsquo;s own source code is licensed under the Apache License 2.0. AGPL-3.0 <code>PyMuPDF</code> (<code>fitz</code>) has been completely removed and replaced with a zero-dependency pure-Python PDF generator. Pre-built Windows installers bundle <strong>FFmpeg 7.1</strong> (<code>ffmpeg-win-x86_64-v7.1.exe</code>, GPL-3.0) strictly as a separate external CLI executable (&ldquo;mere aggregation&rdquo;).</p>
+    <div class="btn-row" style="justify-content:flex-start;margin-top:12px;">
+      <a href="legal/TEXTIFY-LICENSE-APACHE-2.0.txt" class="btn btn-outline">Read Apache-2.0 Text</a>
+      <a href="legal/COPYING.FFMPEG-GPLv3.txt" class="btn btn-outline">Read FFmpeg GPL-3.0 Text</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>FFmpeg 7.1 (GPL-3.0) 3-Year Written Source Offer</h2>
+    <p>Both Windows installers include <code>ffmpeg-win-x86_64-v7.1.exe</code> (<code>gyan.dev</code> essentials build, configured with <code>--enable-gpl --enable-version3 --enable-libx264 --enable-libx265</code>). Download exact corresponding source from <a href="https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz" style="color:var(--volt);text-decoration:underline;">ffmpeg.org</a> and <a href="https://www.gyan.dev/ffmpeg/builds/" style="color:var(--volt);text-decoration:underline;">gyan.dev</a>, or email <a href="mailto:anmol7311tiwari@gmail.com" style="color:#fff;text-decoration:underline;">anmol7311tiwari@gmail.com</a> within 3 years of receiving a binary.</p>
+  </section>
+</div>
+
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>VellaWorks Studio</strong> &bull; Windows Desktop Software &bull; Email: <a href="mailto:anmol7311tiwari@gmail.com">anmol7311tiwari@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="vayan.html">VAYAN</a>
+      <a href="textify.html">TEXTIFY</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="license.html">License</a>
+      <a href="third-party-notices.html">Third-Party Notices</a>
+    </div>
+  </div>
+</footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

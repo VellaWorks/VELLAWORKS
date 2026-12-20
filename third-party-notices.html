@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete dependency licenses and attributions for VAYAN and TEXTIFY.">
+  <title>Third-Party Open-Source Notices — VellaWorks</title>
+  <link rel="icon" type="image/png" href="assets/vellaworks-logo.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>#vw-transition{display:none!important;}</style></noscript>
+</head>
+<body>
+  <div id="vw-transition" class="entering" aria-hidden="true" style="position:fixed;inset:0;background:#070709;z-index:12000;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+    <canvas id="vw-trans-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
+    <div id="vw-trans-flash" style="position:absolute;inset:0;opacity:0;pointer-events:none;z-index:2;"></div>
+    <div class="vw-trans-wrap" style="position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:14px;">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks" class="vw-trans-logo" style="width:96px;height:96px;object-fit:contain;">
+      <span class="vw-trans-wordmark" style="font-family:Outfit,'Segoe UI',system-ui,sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:0.3em;color:#f5f5f7;text-transform:uppercase;">VELLA<b style="color:#ff5412;">WORKS</b></span>
+    </div>
+  </div>
+  <script src="assets/thunder-transition.js"></script>
+  <header class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/vellaworks-logo.png" alt="VellaWorks Logo">
+      <span>VELLA<b>WORKS</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="index.html" class="">Home</a><a href="vayan.html" class="">VAYAN</a><a href="textify.html" class="">TEXTIFY</a><a href="about.html" class="">About Us</a><a href="privacy.html" class="">Privacy</a><a href="terms.html" class="">Terms</a><a href="license.html" class="">License</a><a href="contact.html" class="">Contact</a>
+    </nav>
+  </div>
+</header>
+  <main class="container">
+    
+<div class="page-header">
+  <span class="badge">Attributions &amp; Dependencies</span>
+  <h1><span class="shimmer">Third-Party Notices</span></h1>
+  <p>Full attribution table for third-party libraries, binaries, fonts, skills, and audio assets used by VAYAN and TEXTIFY.</p>
+</div>
+
+<div class="stack">
+  <section class="card" id="vayan">
+    <h2>VAYAN Dependencies (<code>GPL-3.0-or-later</code> Project)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Component</th><th>License</th><th>Closed-Source Safe?</th><th>Open-Source (GPL-3.0+)</th></tr></thead>
+        <tbody>
+          <tr><td><code>FFmpeg 7.1</code> (<code>imageio-ffmpeg</code> binary)</td><td>GPL-3.0</td><td>Separate CLI + source offer only</td><td>Compatible (source offer included)</td></tr>
+          <tr><td><code>mouseinfo</code>, <code>pymsgbox</code> (via <code>pyautogui</code>)</td><td>GPL-3.0-or-later</td><td>No (triggers GPL-3.0)</td><td>Compatible</td></tr>
+          <tr><td><code>edge-tts</code>, <code>frozendict</code></td><td>LGPL-3.0</td><td>Dynamic/relinkable only</td><td>Compatible</td></tr>
+          <tr><td><code>pygame</code></td><td>LGPL-2.1</td><td>Dynamic/relinkable only</td><td>Compatible</td></tr>
+          <tr><td><code>pyttsx3</code>, <code>certifi</code>, <code>tqdm</code></td><td>MPL-2.0 (dual MIT for tqdm)</td><td>Yes (file-level, unmodified)</td><td>Compatible</td></tr>
+          <tr><td>Python 3.12, <code>pywin32</code></td><td>PSF</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>google-genai</code>, <code>groq</code>, <code>openai</code>, <code>mediapipe</code>, <code>opencv-python</code>, <code>requests</code>, <code>selenium</code>, <code>cryptography</code></td><td>Apache-2.0</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>anthropic</code>, <code>bleak</code>, <code>customtkinter</code>, <code>adbutils</code>, <code>uiautomator2</code>, <code>openpyxl</code>, <code>python-pptx</code>, <code>pyaudio</code>, <code>keyboard</code>, <code>mss</code>, <code>rich</code>, <code>urllib3</code></td><td>MIT / CC0</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>SpeechRecognition</code>, <code>numpy</code>, <code>pandas</code>, <code>psutil</code>, <code>pywebview</code>, <code>lxml</code>, <code>pyautogui</code>, <code>pyperclip</code>, <code>python-dotenv</code></td><td>BSD-2 / BSD-3</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>yt-dlp</code></td><td>Unlicense</td><td>Yes (user copyright rules apply)</td><td>Compatible</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px;"><a href="legal/VAYAN-THIRD_PARTY_NOTICES.md" style="color:var(--volt);text-decoration:underline;">Download VAYAN-THIRD_PARTY_NOTICES.md &rarr;</a></p>
+  </section>
+
+  <section class="card" id="textify">
+    <h2>TEXTIFY Dependencies &amp; Assets (<code>Apache-2.0</code> Project)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Component / Asset</th><th>License</th><th>Closed-Source Safe?</th><th>Open-Source (Apache-2.0)</th></tr></thead>
+        <tbody>
+          <tr><td><code>FFmpeg 7.1</code> (<code>imageio-ffmpeg</code> binary)</td><td>GPL-3.0</td><td>Separate CLI + source offer only</td><td>Mere aggregation + GPLv3 notice</td></tr>
+          <tr><td><code>edge-tts</code> (demo reel in <code>transcriber.py</code>)</td><td>LGPL-3.0</td><td>Dynamic/separate + ToS note</td><td>Compatible (unofficial endpoint)</td></tr>
+          <tr><td><code>certifi</code></td><td>MPL-2.0</td><td>Yes (unmodified)</td><td>Compatible</td></tr>
+          <tr><td><code>@img/sharp-win32-x64</code> (CLI dev dep, NOT in exe)</td><td>Apache-2.0 AND LGPL-3.0+</td><td>Not bundled in desktop exe</td><td>Compatible</td></tr>
+          <tr><td><code>fastapi</code>, <code>pydantic</code>, <code>faster-whisper</code>, <code>ctranslate2</code>, <code>pydub</code>, <code>fonttools</code>, <code>react</code>, <code>vite</code>, <code>tailwindcss</code>, <code>gl-transitions</code></td><td>MIT</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>uvicorn</code>, <code>httpx</code>, <code>pywebview</code>, <code>numpy</code></td><td>BSD-3 / Multi-permissive</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>mediapipe</code>, <code>opencv-python</code>, <code>python-multipart</code>, <code>google-genai</code>, <code>hyperframes</code>, <code>typescript</code></td><td>Apache-2.0</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>lucide</code>, <code>lucide-react</code></td><td>ISC</td><td>Yes</td><td>Compatible</td></tr>
+          <tr><td><code>auto-editor</code>, <code>yt-dlp</code></td><td>Unlicense</td><td>Yes (user copyright rules apply)</td><td>Compatible</td></tr>
+          <tr><td><code>brain/skills/</code> (Copyright 2026 <code>iart.ai</code>)</td><td>MIT</td><td>Yes (with license notice)</td><td>Compatible</td></tr>
+          <tr><td>13 Bundled Fonts (Inter, Montserrat, Playfair, etc.)</td><td>SIL OFL 1.1 / Apache-2.0</td><td>Yes (not sold standalone)</td><td>Compatible</td></tr>
+          <tr><td>Optional SFX (<code>romainsimon/uisfx</code>, <code>code4fukui/sound-cc0</code>)</td><td>CC0 1.0 Public Domain</td><td>Yes</td><td>Compatible</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px;"><strong>Removed:</strong> AGPL-3.0 <code>PyMuPDF</code> (<code>fitz</code>) was completely removed from TEXTIFY&rsquo;s codebase and installer. <a href="legal/TEXTIFY-THIRD_PARTY_NOTICES.md" style="color:var(--volt);text-decoration:underline;">Download TEXTIFY-THIRD_PARTY_NOTICES.md &rarr;</a></p>
+  </section>
+</div>
+
+  </main>
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <strong>VellaWorks Studio</strong> &bull; Windows Desktop Software &bull; Email: <a href="mailto:anmol7311tiwari@gmail.com">anmol7311tiwari@gmail.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="vayan.html">VAYAN</a>
+      <a href="textify.html">TEXTIFY</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="license.html">License</a>
+      <a href="third-party-notices.html">Third-Party Notices</a>
+    </div>
+  </div>
+</footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# GitHub blocks single files >100 MB in git push.
+# Upload both Setup.exe installers to GitHub Releases instead!
+downloads/*.exe
+*.tmp
+.DS_Store
+Thumbs.db
