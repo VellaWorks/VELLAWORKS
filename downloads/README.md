@@ -1,11 +1,11 @@
 # Installers (Hosted via GitHub Releases)
 
-GitHub blocks single files larger than `100 MB` inside a Git repository:
-- `VAYAN_Setup.exe` (~322.1 MB)
+GitHub blocks single files larger than `100 MB` inside a Git repository, so all Windows installers are hosted directly on **GitHub Releases**:
 - `TEXTIFY_Setup.exe` (~186.4 MB)
+- `VAYAN_Setup.exe` (~322.2 MB)
+- `Zypdeck_Setup.exe` (~86.6 MB)
 
-Both files remain in this local folder on your PC (ignored by `.gitignore`) so you can upload them directly to **GitHub Releases**:
-https://github.com/VellaWorks/VELLAWORKS/releases/new
+Latest release:
+https://github.com/VellaWorks/VELLAWORKS/releases/latest
 
-Attach exact filenames `VAYAN_Setup.exe` and `TEXTIFY_Setup.exe` to your latest release (e.g., tag `v1.0.0`).
-`vayan.html` and `textify.html` automatically download from `/releases/latest/download/...`.
+`textify.html`, `vayan.html`, and `zypdeck.html` automatically download from `/releases/latest/download/...`.

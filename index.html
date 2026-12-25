@@ -6,7 +6,7 @@
 <title>VellaWorks — Free Alternatives to Paid Software (AI &amp; Video Tools)</title>
 <meta property="og:site_name" content="VellaWorks">
 <meta name="application-name" content="VellaWorks">
-<meta name="description" content="VellaWorks builds free alternatives to paid software for Windows 10/11 — download TEXTIFY (auto Hinglish &amp; English subtitles) and VAYAN (AI workstation assistant) with zero fees and zero ads.">
+<meta name="description" content="VellaWorks builds free alternatives to paid software for Windows 10/11 — download TEXTIFY (video captions), VAYAN (AI assistant), and ZYPDECK (1,200+ themes AI presentation &amp; offline PDF studio) with zero fees and zero ads.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://vellaworks.github.io/VELLAWORKS/">
 <meta name="google-site-verification" content="C3TD5KzQkof3-Di7iPk9fzgrbG6MshsOtqBdduEacyc" />
@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="https://vellaworks.github.io/VELLAWORKS/favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="https://vellaworks.github.io/VELLAWORKS/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="https://vellaworks.github.io/VELLAWORKS/favicon.png">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "VellaWorks", "alternateName": ["VELLAWORKS", "VellaWorks Studio"], "url": "https://vellaworks.github.io/VELLAWORKS/"}, {"@context": "https://schema.org", "@type": "Organization", "name": "VellaWorks", "url": "https://vellaworks.github.io/VELLAWORKS/", "logo": "https://vellaworks.github.io/VELLAWORKS/favicon.png", "email": "anmol7311tiwari@gmail.com", "sameAs": ["https://www.instagram.com/vellaworks.exe/", "https://www.youtube.com/@VELLAWORKS", "https://www.producthunt.com/products/vellaworks"], "founder": {"@type": "Person", "name": "Anmol Tiwari", "url": "https://vellaworks.github.io/anmoltiwari/"}}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "VellaWorks", "alternateName": ["VELLAWORKS", "VellaWorks Studio"], "url": "https://vellaworks.github.io/VELLAWORKS/"}, {"@context": "https://schema.org", "@type": "Organization", "name": "VellaWorks", "url": "https://vellaworks.github.io/VELLAWORKS/", "logo": "https://vellaworks.github.io/VELLAWORKS/favicon.png", "email": "anmol7311tiwari@gmail.com", "sameAs": ["https://www.instagram.com/vellaworks.exe/", "https://www.youtube.com/@VELLAWORKS", "https://www.producthunt.com/products/vellaworks"], "founder": {"@type": "Person", "name": "Anmol Tiwari", "url": "https://vellaworks.github.io/anmoltiwari/"}}, {"@context": "https://schema.org", "@type": "ItemList", "name": "Free Windows Software by VellaWorks", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TEXTIFY", "url": "https://vellaworks.github.io/VELLAWORKS/textify.html"}, {"@type": "ListItem", "position": 2, "name": "VAYAN", "url": "https://vellaworks.github.io/VELLAWORKS/vayan.html"}, {"@type": "ListItem", "position": 3, "name": "Zypdeck", "url": "https://vellaworks.github.io/VELLAWORKS/zypdeck.html"}]}]</script>
 
 <!-- Studio Typography: Outfit (Display), Inter (Body), JetBrains Mono (Indices) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -592,7 +592,7 @@ section {
    ========================================================================== */
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
   margin-top: 48px;
 }
@@ -603,7 +603,7 @@ section {
   flex-direction: column;
   justify-content: space-between;
   gap: 24px;
-  min-height: 360px;
+  min-height: 285px;
 }
 
 .founder-card.founder-lead {
@@ -1186,6 +1186,439 @@ footer {
 .footer-links a:hover { color: var(--volt); }
 @media (max-width: 980px) { .nav-links { gap: 14px; } .nav-links a.hide-md { display: none; } }
 @media (max-width: 560px) { .contact-actions { width: 100%; } .contact-actions a { width: 100%; } }
+
+/* ==========================================================================
+   TRIAL REPLACEMENT: #portfolio TOOL LAUNCHER SPLIT SHOWCASE (SCOPED)
+   ========================================================================== */
+#portfolio .vw-launch-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 44px;
+  align-items: center;
+}
+#portfolio .vw-launch-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(16, 16, 20, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  color: #b4b4c0;
+  margin-bottom: 22px;
+}
+#portfolio .vw-launch-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.18);
+  flex-shrink: 0;
+}
+#portfolio .vw-launch-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2.3rem, 4.7vw, 3.85rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  color: #f4f4f5;
+  margin-bottom: 20px;
+}
+#portfolio .vw-launch-title .vw-volt {
+  color: #d4ff00;
+}
+#portfolio .vw-launch-desc {
+  font-size: 1.02rem;
+  line-height: 1.68;
+  color: #b0b0ba;
+  max-width: 530px;
+  margin-bottom: 28px;
+}
+#portfolio .vw-launch-desc strong {
+  color: #f4f4f5;
+  font-weight: 600;
+}
+#portfolio .vw-launch-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+#portfolio .vw-btn-volt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 12px;
+  background: #d4ff00;
+  color: #09090b;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid #d4ff00;
+  cursor: pointer;
+  transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.2s ease;
+}
+#portfolio .vw-btn-volt:hover {
+  filter: brightness(0.94);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(212, 255, 0, 0.22);
+}
+#portfolio .vw-btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 12px;
+  background: rgba(20, 20, 25, 0.80);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #f4f4f5;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+}
+#portfolio .vw-btn-dark:hover {
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(28, 28, 35, 0.94);
+  transform: translateY(-2px);
+}
+#portfolio .vw-launch-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  font-size: 0.82rem;
+  color: #8e8e98;
+}
+#portfolio .vw-launch-trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+#portfolio .vw-launch-trust-item svg {
+  color: #a8a8b3;
+  flex-shrink: 0;
+}
+
+/* Right Tool Launcher Dock */
+#portfolio .vw-dock {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  background: rgba(14, 14, 18, 0.62);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 28px 64px rgba(0, 0, 0, 0.56);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+#portfolio .vw-dock.dock-pulse {
+  border-color: rgba(212, 255, 0, 0.65);
+  box-shadow: inset 0 1px 0 rgba(212, 255, 0, 0.24), 0 0 0 3px rgba(212, 255, 0, 0.14), 0 28px 64px rgba(0, 0, 0, 0.56);
+}
+#portfolio .vw-dock-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 6px 14px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+#portfolio .vw-dock-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #8e8e98;
+}
+#portfolio .vw-dock-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #34d399;
+  background: rgba(52, 211, 153, 0.11);
+  border: 1px solid rgba(52, 211, 153, 0.30);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+#portfolio .vw-dock-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#portfolio .vw-dock-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 14px;
+  border-radius: 16px;
+  background: rgba(10, 10, 14, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.18s ease;
+}
+#portfolio .vw-dock-item:hover {
+  background: rgba(20, 20, 27, 0.96);
+  transform: translateY(-2px);
+}
+#portfolio .vw-dock-item.vw-textify:hover {
+  border-color: rgba(96, 165, 250, 0.42);
+}
+#portfolio .vw-dock-item.vw-vayan:hover {
+  border-color: rgba(255, 84, 18, 0.48);
+}
+#portfolio .vw-dock-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 13px;
+  background: #08080c;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 4px;
+}
+#portfolio .vw-dock-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 9px;
+  display: block;
+}
+#portfolio .vw-dock-info {
+  flex: 1;
+  min-width: 0;
+}
+#portfolio .vw-dock-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+#portfolio .vw-dock-name {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #f4f4f5;
+  letter-spacing: -0.01em;
+}
+#portfolio .vw-ver {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #b4b4c0;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  padding: 1px 7px;
+  border-radius: 6px;
+}
+#portfolio .vw-dock-sub {
+  font-size: 0.84rem;
+  color: #b0b0ba;
+  line-height: 1.42;
+  margin-bottom: 6px;
+}
+#portfolio .vw-dock-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: #8e8e98;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#portfolio .vw-dock-arrow {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+  color: #f4f4f5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+#portfolio .vw-dock-item.vw-textify:hover .vw-dock-arrow {
+  background: #d4ff00;
+  border-color: #d4ff00;
+  color: #09090b;
+}
+#portfolio .vw-dock-item.vw-vayan:hover .vw-dock-arrow {
+  background: #ff5412;
+  border-color: #ff5412;
+  color: #09090b;
+}
+#portfolio .vw-dock-footer {
+  margin-top: 12px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px dashed rgba(255, 255, 255, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 0.83rem;
+  color: #b0b0ba;
+  transition: border-color 0.18s ease, color 0.18s ease;
+}
+#portfolio .vw-dock-footer:hover {
+  border-color: rgba(255, 84, 18, 0.48);
+  color: #f4f4f5;
+}
+#portfolio .vw-dock-footer strong {
+  color: #ff7a45;
+  font-weight: 600;
+}
+
+
+.nav-links a.nav-product.zypdeck { color: #2dd4bf; }
+#portfolio .vw-dock-item.vw-zypdeck { cursor: pointer; text-align: left; width: 100%; font-family: inherit; }
+#portfolio .vw-dock-item.vw-zypdeck:hover { border-color: rgba(45, 212, 191, 0.50); }
+#portfolio .vw-dock-item.vw-zypdeck:hover .vw-dock-arrow { background: #2dd4bf; border-color: #2dd4bf; color: #09090b; }
+#portfolio .vw-ver.vw-teal {
+  color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.10);
+  border-color: rgba(45, 212, 191, 0.28);
+}
+#portfolio .vw-dock-badge.vw-3 {
+  color: #d4ff00;
+  background: rgba(212, 255, 0, 0.10);
+  border-color: rgba(212, 255, 0, 0.30);
+}
+@media (max-width: 1120px) { .nav-links { gap: 13px; } .nav-links a.hide-md { display: none; } }
+
+/* Compare Tools Modal */
+#vw-compare-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+#vw-compare-modal.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+#vw-compare-modal .vw-cmp-panel {
+  width: 100%;
+  max-width: 720px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #101015;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  padding: 28px;
+  position: relative;
+  box-shadow: 0 30px 72px rgba(0, 0, 0, 0.8);
+}
+#vw-compare-modal .vw-cmp-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+#vw-compare-modal .vw-cmp-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  color: #ff7a45;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 4px;
+}
+#vw-compare-modal .vw-cmp-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #f4f4f5;
+}
+#vw-compare-modal .vw-cmp-scroll {
+  overflow-x: auto;
+}
+#vw-compare-modal table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  min-width: 520px;
+}
+#vw-compare-modal th,
+#vw-compare-modal td {
+  padding: 11px 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #d4d4dc;
+}
+#vw-compare-modal th {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9e9ea9;
+  background: rgba(255, 255, 255, 0.03);
+}
+#vw-compare-modal td:first-child {
+  color: #8e8e98;
+  font-weight: 500;
+  width: 26%;
+}
+#vw-compare-modal .vw-cmp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 960px) {
+  #portfolio .vw-launch-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}
+@media (max-width: 560px) {
+  #portfolio .vw-launch-actions { width: 100%; }
+  #portfolio .vw-btn-volt,
+  #portfolio .vw-btn-dark { width: 100%; }
+  #portfolio .vw-dock { padding: 14px; }
+  #portfolio .vw-dock-head { flex-wrap: wrap; }
+  #portfolio .vw-dock-item { align-items: flex-start; padding: 12px; }
+  #portfolio .vw-dock-icon { width: 46px; height: 46px; }
+  #portfolio .vw-dock-arrow { display: none; }
+}
+
 </style>
 </head>
 <body>
@@ -1219,10 +1652,11 @@ footer {
   </a>
   <div class="nav-links">
     <a href="#hero" id="nav-home" class="active">Home</a>
-    <a href="#about" id="nav-about">Team</a>
     <a href="#portfolio" id="nav-portfolio">Projects</a>
+    <a href="#about" id="nav-about">Team</a>
     <a href="textify.html" class="nav-product">TEXTIFY</a>
     <a href="vayan.html" class="nav-product vayan">VAYAN</a>
+    <a href="zypdeck.html" class="nav-product zypdeck">ZYPDECK</a>
     <a href="#upcoming" id="nav-upcoming" class="hide-md">Upcoming</a>
     <a href="#process" id="nav-process" class="hide-md">How We Work</a>
     <a href="about.html" class="hide-md">About Us</a>
@@ -1249,7 +1683,7 @@ footer {
           <span id="hero-tag-text">VellaWorks Studio</span>
         </div>
         <h1 class="hero-title brand-shimmer" id="hero-title">We design and build <span class="accent-shimmer">practical</span> digital products.</h1>
-        <p class="hero-desc" id="hero-desc">VellaWorks builds free alternatives to paid software — practical Windows AI assistants and video editing tools with zero fees, zero ads, and transparent privacy. Founded by Anmol Tiwari with co-founders Arjit and Shubh Shukla.</p>
+        <p class="hero-desc" id="hero-desc">VellaWorks builds free alternatives to paid software — practical Windows AI assistants and video editing tools with zero fees, zero ads, and transparent privacy. Founded by Anmol Tiwari with co-founders Arjit, Shubh Shukla, and Ojas Rai.</p>
         <div class="hero-actions">
           <a href="#portfolio" class="btn-primary" id="hero-btn-work">View Projects</a>
           <a href="#contact" class="btn-secondary" id="hero-btn-contact">Get in Touch</a>
@@ -1260,7 +1694,137 @@ footer {
 
   <div class="section-divider"></div>
 
-  <!-- 02. TEAM — FOUNDER & CO-FOUNDERS -->
+  <!-- 02. FLAGSHIP TOOLS — TOOL LAUNCHER SECTION (TRIAL) -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="vw-launch-grid">
+        <div>
+          <div class="vw-launch-pill">
+            <span class="vw-launch-dot" aria-hidden="true"></span>
+            <span id="port-pill">Free Windows 10/11 Software &bull; Zero Ads</span>
+          </div>
+
+          <h2 class="vw-launch-title" id="port-title">
+            Free tools built to <span class="vw-volt">replace</span> paid software.
+          </h2>
+
+          <p class="vw-launch-desc" id="port-desc">
+            No subscriptions. No watermarks. Download <strong>TEXTIFY</strong> for video captions, <strong>VAYAN</strong> for a smart AI assistant, or <strong>ZYPDECK</strong> for AI presentations &amp; PDF tools on Windows.
+          </p>
+
+          <div class="vw-launch-actions">
+            <button type="button" class="vw-btn-volt" id="port-explore-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span id="port-explore-text">Explore Free Tools</span>
+            </button>
+            <button type="button" class="vw-btn-dark" id="port-compare-btn">Compare Tools</button>
+          </div>
+
+          <div class="vw-launch-trust">
+            <span class="vw-launch-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>SHA-256 Verified</span>
+            </span>
+            <span class="vw-launch-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+              <span>Zero Ad Trackers</span>
+            </span>
+            <span class="vw-launch-trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span>Win 10 / 11 (64-bit)</span>
+            </span>
+          </div>
+        </div>
+
+        <aside class="vw-dock" id="vw-tool-dock" aria-label="VellaWorks Tool Launcher">
+          <div class="vw-dock-head">
+            <span class="vw-dock-label" id="dock-label">VellaWorks Tool Launcher</span>
+            <span class="vw-dock-badge vw-3" id="dock-badge">3 Tools</span>
+          </div>
+
+          <div class="vw-dock-list">
+            <a href="textify.html" class="vw-dock-item vw-textify">
+              <div class="vw-dock-icon">
+                <img src="assets/textify-logo.png" alt="TEXTIFY Icon">
+              </div>
+              <div class="vw-dock-info">
+                <div class="vw-dock-title-row">
+                  <span class="vw-dock-name">TEXTIFY</span>
+                  <span class="vw-ver">v3.0.0</span>
+                </div>
+                <p class="vw-dock-sub" id="dock-textify-sub">Auto Hinglish &amp; English video captions.</p>
+                <div class="vw-dock-meta">
+                  <span>186.4 MB</span>
+                  <span>&bull;</span>
+                  <span>Free</span>
+                  <span>&bull;</span>
+                  <span>Video Editor</span>
+                </div>
+              </div>
+              <span class="vw-dock-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </a>
+
+            <a href="vayan.html" class="vw-dock-item vw-vayan">
+              <div class="vw-dock-icon">
+                <img src="assets/vayan-logo.svg" alt="VAYAN Icon">
+              </div>
+              <div class="vw-dock-info">
+                <div class="vw-dock-title-row">
+                  <span class="vw-dock-name">VAYAN</span>
+                  <span class="vw-ver">v2.0.0</span>
+                </div>
+                <p class="vw-dock-sub" id="dock-vayan-sub">Smart AI desktop assistant for Windows.</p>
+                <div class="vw-dock-meta">
+                  <span>322.2 MB</span>
+                  <span>&bull;</span>
+                  <span>Free</span>
+                  <span>&bull;</span>
+                  <span>AI Assistant</span>
+                </div>
+              </div>
+              <span class="vw-dock-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </a>
+
+            <a href="zypdeck.html" class="vw-dock-item vw-zypdeck" id="vw-zypdeck-card">
+              <div class="vw-dock-icon">
+                <img src="assets/zypdeck-logo.png" alt="Zypdeck Icon">
+              </div>
+              <div class="vw-dock-info">
+                <div class="vw-dock-title-row">
+                  <span class="vw-dock-name">ZYPDECK</span>
+                  <span class="vw-ver vw-teal">v1.0.0</span>
+                </div>
+                <p class="vw-dock-sub" id="dock-zypdeck-sub">Free AI presentation &amp; PDF studio.</p>
+                <div class="vw-dock-meta">
+                  <span>86.6 MB</span>
+                  <span>&bull;</span>
+                  <span>Free</span>
+                  <span>&bull;</span>
+                  <span>Decks &amp; PDF</span>
+                </div>
+              </div>
+              <span class="vw-dock-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </a>
+          </div>
+
+          <a href="#upcoming" class="vw-dock-footer">
+            <span id="dock-footer-text"><strong>5 more tools</strong> currently in development</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- 03. TEAM — FOUNDER & CO-FOUNDERS -->
   <section id="about">
     <div class="container">
       <div class="reveal">
@@ -1330,57 +1894,26 @@ footer {
             </div>
           </div>
         </article>
-      </div>
-    </div>
-  </section>
 
-  <div class="section-divider"></div>
-
-  <!-- 03. FLAGSHIP PROJECTS (TEXTIFY & VAYAN) -->
-  <section id="portfolio">
-    <div class="container">
-      <div class="reveal">
-        <p class="section-eyebrow" id="port-eyebrow">Projects</p>
-        <h2 class="section-heading brand-shimmer" id="port-heading">Featured Work</h2>
-        <p class="section-lead" id="port-lead">Two flagship products built at VellaWorks. Select either project to view details or open the live link.</p>
-      </div>
-
-      <div class="projects-grid">
-        <!-- Textify -->
-        <button type="button" class="fx-card project-card reveal tilt-card" data-project="textify">
+        <!-- 04: Ojas Rai — Co-Founder -->
+        <article class="fx-card founder-card reveal tilt-card">
           <div>
-            <div class="project-top">
-              <span class="project-num">01</span>
-              <span class="project-type" id="proj1-type">Free Subtitle Studio</span>
+            <div class="founder-badge-row">
+              <p class="founder-meta" id="ojas-badge">Co-Founder</p>
+              <span class="founder-idx">04</span>
             </div>
-            <h3 class="project-title brand-shimmer">TEXTIFY</h3>
-            <p class="project-desc" id="proj1-desc">Free Windows alternative to paid caption apps — auto word-level subtitles in English, Hinglish &amp; 45+ languages with animations, fonts, templates, zero fees &amp; zero ads.</p>
+            <h3 class="founder-name">Ojas Rai</h3>
+            <p class="founder-role" id="ojas-role">Operations &amp; Coordination</p>
+            <p class="founder-bio" id="ojas-bio">Works alongside Shubh Shukla on cooperative workflows, studio operations, and partnerships at VellaWorks &mdash; helping keep releases organized and delivery smooth.</p>
           </div>
-          <div class="project-bottom">
-            <span class="project-link-text" id="proj1-cta">Download TEXTIFY for Windows</span>
-            <span class="arrow-circle" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-            </span>
-          </div>
-        </button>
-
-        <!-- VAYAN — Personal AI Workstation Assistant -->
-        <button type="button" class="fx-card project-card reveal tilt-card" data-project="vayan">
-          <div>
-            <div class="project-top">
-              <span class="project-num">02</span>
-              <span class="project-type" id="proj2-type">AI Workstation Assistant</span>
+          <div class="founder-footer">
+            <div class="tag-row">
+              <span class="chip">Operations</span>
+              <span class="chip">Coordination</span>
+              <span class="chip">Teamwork</span>
             </div>
-            <h3 class="project-title brand-shimmer">VAYAN</h3>
-            <p class="project-desc" id="proj2-desc">Local-first Windows AI assistant with bring-your-own-key multi-LLM routing, offline double-clap wake option, local computer vision, and smart-home LAN control.</p>
           </div>
-          <div class="project-bottom">
-            <span class="project-link-text" id="proj2-cta">Download VAYAN for Windows</span>
-            <span class="arrow-circle" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-            </span>
-          </div>
-        </button>
+        </article>
       </div>
     </div>
   </section>
@@ -1460,7 +1993,7 @@ footer {
         <div class="fx-card info-card reveal">
           <span class="info-index">01</span>
           <h3 class="info-title" id="coop1-title">Direct Partnership</h3>
-          <p class="info-desc" id="coop1-desc">You speak directly with Anmol, Arjit, and Shubh throughout the project. No unnecessary layers and fast decisions.</p>
+          <p class="info-desc" id="coop1-desc">You speak directly with Anmol, Arjit, Shubh, and Ojas throughout the project. No unnecessary layers and fast decisions.</p>
         </div>
         <div class="fx-card info-card reveal">
           <span class="info-index">02</span>
@@ -1537,12 +2070,13 @@ footer {
           <img src="assets/vellaworks-logo.png" alt="VellaWorks" class="footer-logo-img">
           <span class="footer-brand">VELLA<span>WORKS</span></span>
         </div>
-        <div class="footer-meta">Anmol Tiwari, Arjit &amp; Shubh Shukla — India &bull; <a href="mailto:anmol7311tiwari@gmail.com" style="color:#b4b4c0;text-decoration:none;">anmol7311tiwari@gmail.com</a> &bull; <a href="https://www.instagram.com/vellaworks.exe/" target="_blank" rel="noopener noreferrer" style="color:#ff8c59;text-decoration:none;">@vellaworks.exe</a></div>
+        <div class="footer-meta">Anmol Tiwari, Arjit, Shubh Shukla &amp; Ojas Rai — India &bull; <a href="mailto:anmol7311tiwari@gmail.com" style="color:#b4b4c0;text-decoration:none;">anmol7311tiwari@gmail.com</a> &bull; <a href="https://www.instagram.com/vellaworks.exe/" target="_blank" rel="noopener noreferrer" style="color:#ff8c59;text-decoration:none;">@vellaworks.exe</a></div>
         <div class="footer-meta">&copy; 2026 VellaWorks</div>
       </div>
       <div class="footer-links">
         <a href="textify.html">TEXTIFY</a>
         <a href="vayan.html">VAYAN</a>
+        <a href="zypdeck.html">ZYPDECK</a>
         <a href="about.html">About Us</a>
         <a href="contact.html">Contact</a>
         <a href="privacy.html">Privacy Policy</a>
@@ -1574,6 +2108,41 @@ footer {
   </div>
 </div>
 
+<div id="vw-compare-modal" aria-hidden="true">
+  <div class="vw-cmp-panel" role="dialog" aria-modal="true" aria-labelledby="vw-cmp-heading">
+    <button type="button" class="modal-close" id="vw-cmp-close" aria-label="Close comparison">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></svg>
+    </button>
+    <div class="vw-cmp-head">
+      <div>
+        <div class="vw-cmp-kicker">Side-by-Side Comparison</div>
+        <h3 class="vw-cmp-title" id="vw-cmp-heading">TEXTIFY vs VAYAN vs ZYPDECK</h3>
+      </div>
+    </div>
+    <div class="vw-cmp-scroll">
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>TEXTIFY v3.0.0</th><th>VAYAN v2.0.0</th><th>ZYPDECK v1.0.0</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Best for</td><td>Auto Hinglish &amp; English video captions / Reels</td><td>Smart AI desktop assistant for Windows</td><td>AI presentations, live PowerPoint &amp; PDF tools</td></tr>
+          <tr><td>Replaces Paid Tools</td><td>CapCut Pro, Submagic, VEED</td><td>Paid AI desktop copilots</td><td>Gamma, Beautiful.ai, Tome, Canva Pro, Acrobat &amp; Smallpdf</td></tr>
+          <tr><td>Price &amp; Ads</td><td>Free (₹0) &bull; Zero ads</td><td>Free (₹0) &bull; Zero ads</td><td>Free (₹0) &bull; Zero ads</td></tr>
+          <tr><td>Installer Size</td><td>186.4 MB</td><td>322.2 MB</td><td>86.6 MB</td></tr>
+          <tr><td>Highlights</td><td>Whisper, 13 fonts, 25 SFX</td><td>Voice, Telegram, vision &amp; workflows</td><td>1,200 themes, 364 fonts, 608 transitions, 12+ PDF tools</td></tr>
+          <tr><td>Account / Keys</td><td>Verified Email or GitHub (keys optional)</td><td>Bring-your-own LLM API key</td><td>Optional BYOK (Gemini/OpenAI/Groq/Ollama)</td></tr>
+          <tr><td>Offline Mode</td><td>Local render after sign-in &amp; model setup</td><td>Offline commands &amp; clap wake</td><td>100% offline-ready native Python app</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="vw-cmp-actions">
+      <a href="textify.html" class="btn-primary" style="background:#d4ff00;color:#09090b;border-color:#d4ff00;">Download TEXTIFY</a>
+      <a href="vayan.html" class="btn-primary">Download VAYAN</a>
+      <a href="zypdeck.html" class="btn-primary" style="background:#2dd4bf;color:#09090b;border-color:#2dd4bf;">Download ZYPDECK</a>
+    </div>
+  </div>
+</div>
+
 <div id="vw-toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -1582,7 +2151,8 @@ footer {
    ========================================================================== */
 const PROJECT_LINKS = {
   textify: "textify.html",
-  vayan: "vayan.html"
+  vayan: "vayan.html",
+  zypdeck: "zypdeck.html"
 };
 
 /* ==========================================================================
@@ -1845,7 +2415,7 @@ const LANG = {
     navHome: "Home", navAbout: "Team", navPortfolio: "Projects", navUpcoming: "Upcoming", navProcess: "How We Work", navContact: "Contact",
     heroTag: "VellaWorks Studio",
     heroTitle: 'We design and build <span class="accent-shimmer">practical</span> digital products.',
-    heroDesc: "VellaWorks builds free alternatives to paid software — practical Windows AI assistants and video editing tools with zero fees, zero ads, and transparent privacy. Founded by Anmol Tiwari with co-founders Arjit and Shubh Shukla.",
+    heroDesc: "VellaWorks builds free alternatives to paid software — practical Windows AI assistants and video editing tools with zero fees, zero ads, and transparent privacy. Founded by Anmol Tiwari with co-founders Arjit, Shubh Shukla, and Ojas Rai.",
     heroBtnWork: "View Projects", heroBtnContact: "Get in Touch",
     aboutEyebrow: "Team", aboutHeading: "The people behind VellaWorks",
     aboutLead: "A tight-knit founding team combining core product vision, engineering, and smooth studio operations.",
@@ -1856,6 +2426,8 @@ const LANG = {
     arjitBio: "Leads web engineering and technical architecture at VellaWorks. Focuses on clean code, fast load times, and dependable systems that scale smoothly as products grow.",
     shubhBadge: "Co-Founder", shubhRole: "Operations & Client Coordination",
     shubhBio: "Leads cooperative workflows, studio operations, and client partnerships at VellaWorks. Keeps communication direct, schedules clear, and every delivery running smoothly.",
+    ojasBadge: "Co-Founder", ojasRole: "Operations & Coordination",
+    ojasBio: "Works alongside Shubh Shukla on cooperative workflows, studio operations, and partnerships at VellaWorks — helping keep releases organized and delivery smooth.",
     portEyebrow: "Projects", portHeading: "Featured Work",
     portLead: "Two flagship products built at VellaWorks. Select either project to view details or open the live link.",
     proj1Type: "Video Caption Studio",
@@ -1867,7 +2439,7 @@ const LANG = {
     upcomingLead: "Five upcoming projects currently in development at VellaWorks. Details stay under wraps until launch.",
     processEyebrow: "How We Work", processHeading: "Built on clear collaboration",
     processLead: "We work closely with every client — straightforward communication, regular working previews, and clean handover.",
-    coop1Title: "Direct Partnership", coop1Desc: "You speak directly with Anmol, Arjit, and Shubh throughout the project. No unnecessary layers and fast decisions.",
+    coop1Title: "Direct Partnership", coop1Desc: "You speak directly with Anmol, Arjit, Shubh, and Ojas throughout the project. No unnecessary layers and fast decisions.",
     coop2Title: "Transparent Milestones", coop2Desc: "We share working builds early and often so you can review, give feedback, and guide the direction before launch.",
     coop3Title: "Clean Handover", coop3Desc: "Every website, app, and design system is delivered with organized source files so your team owns it completely.",
     srv1Title: "AI & Automation", srv1Desc: "Custom AI assistants, smart automation tools, and intelligent software systems built for real everyday workflows.",
@@ -1892,6 +2464,8 @@ const LANG = {
     arjitBio: "VellaWorks में वेब इंजीनियरिंग और टेक्निकल आर्किटेक्चर संभालते हैं। साफ़ कोड, तेज़ परफॉर्मेंस और स्केलेबल सिस्टम पर ध्यान देते हैं।",
     shubhBadge: "सह-संस्थापक", shubhRole: "ऑपरेशंस और क्लाइंट कोऑर्डिनेशन",
     shubhBio: "VellaWorks में कोऑपरेटिव वर्कफ़्लो, स्टूडियो ऑपरेशंस और क्लाइंट पार्टनरशिप संभालते हैं ताकि हर प्रोजेक्ट समय पर पूरा हो।",
+    ojasBadge: "सह-संस्थापक", ojasRole: "ऑपरेशंस और कोऑर्डिनेशन",
+    ojasBio: "VellaWorks में शुभ शुक्ला के साथ कोऑपरेटिव वर्कफ़्लो, स्टूडियो ऑपरेशंस और पार्टनरशिप में सहयोग करते हैं।",
     portEyebrow: "प्रोजेक्ट्स", portHeading: "प्रमुख कार्य",
     portLead: "VellaWorks के दो मुख्य प्रोजेक्ट्स। विवरण देखने या लिंक खोलने के लिए किसी भी कार्ड पर क्लिक करें।",
     proj1Type: "वीडियो कैप्शन स्टूडियो",
@@ -1903,7 +2477,7 @@ const LANG = {
     upcomingLead: "VellaWorks में पाँच नए प्रोजेक्ट्स पर काम चल रहा है। लॉन्च होने तक जानकारी गुप्त है।",
     processEyebrow: "हमारा तरीका", processHeading: "सीधा और पारदर्शी सहयोग",
     processLead: "हम हर क्लाइंट के साथ मिलकर काम करते हैं — स्पष्ट बातचीत, नियमित अपडेट और पूरा हैंडओवर।",
-    coop1Title: "सीधी साझेदारी", coop1Desc: "पूरी प्रक्रिया में आप सीधे अनमोल, अर्जित और शुभ से बात करते हैं। कोई बिचौलिया नहीं और तेज़ फैसले।",
+    coop1Title: "सीधी साझेदारी", coop1Desc: "पूरी प्रक्रिया में आप सीधे अनमोल, अर्जित, शुभ और ओजस से बात करते हैं। कोई बिचौलिया नहीं और तेज़ फैसले।",
     coop2Title: "स्पष्ट माइलस्टोन", coop2Desc: "हम हर चरण में वर्किंग बिल्ड साझा करते हैं ताकि आप समय रहते फीडबैक दे सकें।",
     coop3Title: "पूरा हैंडओवर", coop3Desc: "हर वेबसाइट और ऐप व्यवस्थित कोड के साथ दिया जाता है ताकि पूरा नियंत्रण आपके पास रहे।",
     srv1Title: "AI और ऑटोमेशन", srv1Desc: "असली वर्कफ़्लो के लिए कस्टम AI असिस्टेंट, स्मार्ट ऑटोमेशन और इंटेलिजेंट सॉफ्टवेयर टूल्स।",
@@ -1928,6 +2502,8 @@ const LANG = {
     arjitBio: "VellaWorks mein web engineering aur technical architecture handle karte hain. Clean code, fast speed aur dependable systems par focus rehta hai.",
     shubhBadge: "Co-Founder", shubhRole: "Operations & Client Coordination",
     shubhBio: "VellaWorks mein cooperative operations, partnerships aur client coordination sambhalte hain taaki har project smooth aur time par deliver ho.",
+    ojasBadge: "Co-Founder", ojasRole: "Operations & Coordination",
+    ojasBio: "Shubh Shukla ke saath VellaWorks mein cooperative workflows, operations aur coordination sambhalte hain.",
     portEyebrow: "Projects", portHeading: "Featured Work",
     portLead: "VellaWorks ke do flagship projects. Details dekhne ya live link kholne ke liye kisi bhi project par click karein.",
     proj1Type: "Video Caption Studio",
@@ -1939,7 +2515,7 @@ const LANG = {
     upcomingLead: "VellaWorks mein 5 naye projects par kaam chal raha hai. Launch hone tak sab secret hai.",
     processEyebrow: "How We Work", processHeading: "Simple aur transparent collaboration",
     processLead: "Hum aapki team ke saath milkar kaam karte hain — seedhi baat, regular progress aur clean handover.",
-    coop1Title: "Direct Partnership", coop1Desc: "Poore project mein aap seedha Anmol, Arjit aur Shubh se baat karte ho. Koi middle layer nahi, fast decisions.",
+    coop1Title: "Direct Partnership", coop1Desc: "Poore project mein aap seedha Anmol, Arjit, Shubh aur Ojas se baat karte ho. Koi middle layer nahi, fast decisions.",
     coop2Title: "Transparent Milestones", coop2Desc: "Hum har step par working build share karte hain taaki aap time par feedback de sako.",
     coop3Title: "Clean Handover", coop3Desc: "Har website, app aur design file proper structure ke saath milti hai taaki poora control aapke paas rahe.",
     srv1Title: "AI & Automation", srv1Desc: "Real daily workflows ke liye custom AI assistants, smart automation aur intelligent software tools.",
@@ -1982,6 +2558,9 @@ document.getElementById('lang-switch').addEventListener('change', (e) => {
   set('shubh-badge', t.shubhBadge);
   set('shubh-role', t.shubhRole);
   set('shubh-bio', t.shubhBio);
+  set('ojas-badge', t.ojasBadge);
+  set('ojas-role', t.ojasRole);
+  set('ojas-bio', t.ojasBio);
   set('port-eyebrow', t.portEyebrow);
   set('port-heading', t.portHeading);
   set('port-lead', t.portLead);
@@ -2037,13 +2616,13 @@ function initArchitectural3D() {
   const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 100);
   camera.position.set(0, 0, 14);
 
-  scene.add(new THREE.AmbientLight(0xffffff, 0.42));
+  scene.add(new THREE.AmbientLight(0xffffff, 0.65));
 
-  const orangeLight = new THREE.DirectionalLight(0xff5412, 1.85);
+  const orangeLight = new THREE.DirectionalLight(0xff5412, 2.35);
   orangeLight.position.set(8, 7, 8);
   scene.add(orangeLight);
 
-  const voltLight = new THREE.DirectionalLight(0xd4ff00, 1.15);
+  const voltLight = new THREE.DirectionalLight(0xd4ff00, 1.6);
   voltLight.position.set(-8, -5, 6);
   scene.add(voltLight);
 
@@ -2058,9 +2637,11 @@ function initArchitectural3D() {
   const coreMesh = new THREE.Mesh(
     new THREE.IcosahedronGeometry(2.55, 0),
     new THREE.MeshStandardMaterial({
-      color: 0x15151a,
+      color: 0x202028,
+      emissive: 0x1a0b04,
+      emissiveIntensity: 0.45,
       metalness: 0.78,
-      roughness: 0.32,
+      roughness: 0.28,
       flatShading: true
     })
   );
@@ -2068,20 +2649,20 @@ function initArchitectural3D() {
 
   const wireMesh = new THREE.LineSegments(
     new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(3.05, 0)),
-    new THREE.LineBasicMaterial({ color: 0xff5412, transparent: true, opacity: 0.38 })
+    new THREE.LineBasicMaterial({ color: 0xff5412, transparent: true, opacity: 0.62 })
   );
   sculpture.add(wireMesh);
 
   const ringVolt = new THREE.Mesh(
     new THREE.TorusGeometry(4.05, 0.022, 12, 110),
-    new THREE.MeshBasicMaterial({ color: 0xd4ff00, transparent: true, opacity: 0.28 })
+    new THREE.MeshBasicMaterial({ color: 0xd4ff00, transparent: true, opacity: 0.46 })
   );
   ringVolt.rotation.x = Math.PI / 2.6;
   sculpture.add(ringVolt);
 
   const ringOrange = new THREE.Mesh(
     new THREE.TorusGeometry(4.55, 0.016, 12, 110),
-    new THREE.MeshBasicMaterial({ color: 0xff5412, transparent: true, opacity: 0.22 })
+    new THREE.MeshBasicMaterial({ color: 0xff5412, transparent: true, opacity: 0.38 })
   );
   ringOrange.rotation.y = Math.PI / 3;
   sculpture.add(ringOrange);
@@ -2097,10 +2678,10 @@ function initArchitectural3D() {
   const ptsGeo = new THREE.BufferGeometry();
   ptsGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   const ptsMesh = new THREE.Points(ptsGeo, new THREE.PointsMaterial({
-    color: 0xc4c4cc,
-    size: 0.065,
+    color: 0xd4d4dc,
+    size: 0.072,
     transparent: true,
-    opacity: 0.36
+    opacity: 0.50
   }));
   scene.add(ptsMesh);
 
@@ -2160,7 +2741,111 @@ function initArchitectural3D() {
   animate();
 }
 
-window.addEventListener('load', initArchitectural3D);
+
+/* ==========================================================================
+   TRIAL #portfolio LAUNCHER INTERACTIONS (EXPLORE PULSE + COMPARE MODAL)
+   ========================================================================== */
+(function initTrialLauncher() {
+  // Zypdeck card navigates directly to zypdeck.html
+
+  const exploreBtn = document.getElementById('port-explore-btn');
+  const dock = document.getElementById('vw-tool-dock');
+  if (exploreBtn && dock) {
+    exploreBtn.addEventListener('click', () => {
+      dock.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      dock.classList.remove('dock-pulse');
+      void dock.offsetWidth;
+      dock.classList.add('dock-pulse');
+      setTimeout(() => dock.classList.remove('dock-pulse'), 1400);
+    });
+  }
+
+  const cmpBtn = document.getElementById('port-compare-btn');
+  const cmpModal = document.getElementById('vw-compare-modal');
+  const cmpClose = document.getElementById('vw-cmp-close');
+  function closeCmp() {
+    if (!cmpModal) return;
+    cmpModal.classList.remove('open');
+    cmpModal.setAttribute('aria-hidden', 'true');
+  }
+  if (cmpBtn && cmpModal) {
+    cmpBtn.addEventListener('click', () => {
+      cmpModal.classList.add('open');
+      cmpModal.setAttribute('aria-hidden', 'false');
+      if (cmpClose) cmpClose.focus();
+    });
+  }
+  if (cmpClose) cmpClose.addEventListener('click', closeCmp);
+  if (cmpModal) cmpModal.addEventListener('click', (e) => { if (e.target === cmpModal) closeCmp(); });
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && cmpModal && cmpModal.classList.contains('open')) closeCmp();
+  });
+
+  // Update new #portfolio split showcase copy when original language switcher changes
+  const PORT_LANG = {
+    en: {
+      pill: 'Free Windows 10/11 Software • Zero Ads',
+      title: 'Free tools built to <span class="vw-volt">replace</span> paid software.',
+      desc: 'No subscriptions. No watermarks. Download <strong>TEXTIFY</strong> for video captions, <strong>VAYAN</strong> for a smart AI assistant, or <strong>ZYPDECK</strong> for AI presentations &amp; PDF tools on Windows.',
+      explore: 'Explore Free Tools',
+      compare: 'Compare Tools',
+      dockLabel: 'VellaWorks Tool Launcher',
+      dockBadge: '3 Tools',
+      textify: 'Auto Hinglish & English video captions.',
+      vayan: 'Smart AI desktop assistant for Windows.',
+      zypdeck: 'Free AI presentation & PDF studio.',
+      footer: '<strong>5 more tools</strong> currently in development'
+    },
+    hi: {
+      pill: 'फ्री Windows 10/11 सॉफ्टवेयर • बिना विज्ञापन',
+      title: 'पेड सॉफ्टवेयर के <span class="vw-volt">फ्री</span> विकल्प।',
+      desc: 'कोई सब्सक्रिप्शन नहीं, कोई वॉटरमार्क नहीं। <strong>TEXTIFY</strong>, <strong>VAYAN</strong> और <strong>ZYPDECK</strong> — Windows के लिए बिल्कुल फ्री डाउनलोड करें।',
+      explore: 'फ्री टूल्स देखें',
+      compare: 'टूल्स की तुलना करें',
+      dockLabel: 'VellaWorks टूल लॉन्चर',
+      dockBadge: '3 टूल्स',
+      textify: 'ऑटो Hinglish और English वीडियो कैप्शन।',
+      vayan: 'Windows के लिए स्मार्ट AI डेस्कटॉप असिस्टेंट।',
+      zypdeck: 'फ्री AI प्रेज़ेंटेशन और PDF स्टूडियो।',
+      footer: '<strong>5 नए टूल्स</strong> अभी डेवलपमेंट में हैं'
+    },
+    hing: {
+      pill: 'Free Windows 10/11 Software • Zero Ads',
+      title: 'Paid software ke <span class="vw-volt">free</span> alternatives.',
+      desc: 'Na subscription, na watermark. <strong>TEXTIFY</strong>, <strong>VAYAN</strong> aur <strong>ZYPDECK</strong> — Windows ke liye seedha free download karo.',
+      explore: 'Free Tools Dekho',
+      compare: 'Compare Tools',
+      dockLabel: 'VellaWorks Tool Launcher',
+      dockBadge: '3 Tools',
+      textify: 'Auto Hinglish & English video captions.',
+      vayan: 'Smart AI desktop assistant for Windows.',
+      zypdeck: 'Free AI presentation & PDF studio.',
+      footer: '<strong>5 aur tools</strong> abhi ban rahe hain'
+    }
+  };
+  const sw = document.getElementById('lang-switch');
+  if (sw) {
+    sw.addEventListener('change', (e) => {
+      const t = PORT_LANG[e.target.value];
+      if (!t) return;
+      const st = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      const sh = (id, v) => { const el = document.getElementById(id); if (el) el.innerHTML = v; };
+      st('port-pill', t.pill);
+      sh('port-title', t.title);
+      sh('port-desc', t.desc);
+      st('port-explore-text', t.explore);
+      st('port-compare-btn', t.compare);
+      st('dock-label', t.dockLabel);
+      st('dock-badge', t.dockBadge);
+      st('dock-textify-sub', t.textify);
+      st('dock-vayan-sub', t.vayan);
+      st('dock-zypdeck-sub', t.zypdeck);
+      sh('dock-footer-text', t.footer);
+    });
+  }
+})();
+
+if (document.readyState === 'complete') { initArchitectural3D(); } else { window.addEventListener('load', initArchitectural3D); }
 </script>
 <script src="assets/thunder-transition.js" data-skip-entry="true"></script>
 </body>
